@@ -1,7 +1,7 @@
 Fundo,P/VP,Status
-AFHI11,1,00,Sucesso
-ALZR11,0,99,Sucesso
-BRCO11,0,99,Sucesso
+AFHI11,1,01,Sucesso
+ALZR11,1,00,Sucesso
+BRCO11,0,98,Sucesso
 BTLG11,1,01,Sucesso
 GARE11,0,97,Sucesso
 HGBS11,0,92,Sucesso
@@ -12,10 +12,10 @@ HGRU11,0,99,Sucesso
 HSML11,0,82,Sucesso
 KNCR11,1,03,Sucesso
 KNHF11,0,92,Sucesso
-KNIP11,0,95,Sucesso
-KNRI11,0,89,Sucesso
+KNIP11,0,94,Sucesso
+KNRI11,0,90,Sucesso
 KNSC11,0,98,Sucesso
-LVBI11,0,90,Sucesso
+LVBI11,0,91,Sucesso
 PCIP11,0,88,Sucesso
 PMLL11,0,82,Sucesso
 PVBI11,0,70,Sucesso
@@ -23,4 +23,4 @@ RBRR11,0,94,Sucesso
 RBVA11,0,90,Sucesso
 TEPP11,0,84,Sucesso
 TRXF11,0,99,Sucesso
-XPML11,0,95,Sucesso
+XPML11,0,94,Sucesso
